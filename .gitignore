@@ -10,3 +10,7 @@ dist/
 build/
 # VSCode
 .vscode/
+
+# Ignore build and node modules
+frontend/node_modules/
+backend/.venv/
